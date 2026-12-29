@@ -70,3 +70,7 @@ python scripts/merge_datasets.py
 Then load `data/master_dataset.csv` into Power BI and add the DAX from `dax/model.dax`.
 
 > The regex patterns and credit maps are written for one specific result-chart format. Other formats will need adjustments.
+
+## Author
+
+Built by [Pranav Chhabra](https://pranavchhabra.pages.dev/), data analyst in Agra. There's a short, visual version of this project [on my portfolio](https://pranavchhabra.pages.dev/students).
